@@ -1,0 +1,25 @@
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Generated data and training artifacts.
+data/
+artifacts/
+checkpoints/
+runs/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Local logs.
+*.log
+wandb/
+
+# Local snapshot of an older revision; not part of the project history.
+BS_Backup_20261105/
+
